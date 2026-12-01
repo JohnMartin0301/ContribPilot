@@ -145,4 +145,4 @@
 
 ---
 
-*Last auto-updated: November 2026*
+*Last auto-updated: December 2026*
